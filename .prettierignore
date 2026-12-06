@@ -1,7 +1,0 @@
-node_modules
-dist
-*.min.js
-.obsidian
-.stfolder
-*.go
-go.mod

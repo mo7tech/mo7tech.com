@@ -1,9 +1,7 @@
 {
   "recommendations": [
-    // "antfu.unocss",
-    // "antfu.iconify",
-    "esbenp.prettier-vscode",
-    "dbaeumer.vscode-eslint",
-    // "Vue.volar"
+    "oxc.oxc-vscode", // oxfmt 和 oxlint
+    "bradlc.vscode-tailwindcss", // TailwindCSS
+    "Vue.volar" // Vue3
   ]
 }

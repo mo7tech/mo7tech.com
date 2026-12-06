@@ -1,33 +1,25 @@
 {
   "name": "mo7tech.com-website",
-  "private": true,
   "version": "1.0.0",
+  "private": true,
   "description": "GitHub Organization profile for Mo7 Tech Co., Ltd.",
-  "author": "mo7cc <mo7cc@mo7tech.com>",
   "homepage": "https://mo7tech.com",
+  "author": "mo7cc <mo7cc@mo7tech.com>",
   "type": "module",
-  "engines": {
-    "node": ">=24",
-    "pnpm": ">=11"
-  },
   "scripts": {
-    "git-sync": "node script/script_git_sync.js",
-    "re-update": "shx rm -rf ./node_modules ./pnpm-lock.yaml && pnpm update",
-    "deploy": " node script/script_deploy.js",
-    "format": "prettier --write ."
+    "git-sync": "bun script/script_git_sync.js",
+    "deploy": " bun script/script_deploy.js",
+    "fix": "oxlint --fix && oxfmt --write ."
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "@vue/eslint-config-typescript": "^14.9.0",
-    "eslint": "^10.9.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-vue": "^10.10.0",
-    "globals": "^17.11.0",
-    "prettier": "^3.9.6",
-    "@prettier/plugin-xml": "^3.4.2",
-    "eta": "^4.6.0",
     "dayjs": "^1.11.23",
-    "execa": "^10.0.1",
-    "typescript": "^5.9.3"
+    "eta": "^4.6.1",
+    "execa": "^10.2.1",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "~6.0.3"
+  },
+  "engines": {
+    "bun": ">=1.4"
   }
 }
