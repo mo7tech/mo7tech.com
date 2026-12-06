@@ -12,25 +12,25 @@
     "**/dist-ssr/**"
   ],
   "rules": {
+    // 强制使用大括号包裹代码块，避免分支结构含糊或遗漏。
     "curly": "error",
+    // switch 必须包含 default 分支，避免漏处理未知情况。
     "default-case": "error",
+    // 禁止使用 var，统一使用 let 或 const。
     "no-var": "error",
+    // 变量不会再次赋值时优先声明为 const。
     "prefer-const": "error",
+    // 拼接字符串时优先使用模板字符串。
     "prefer-template": "error",
+    // 禁止嵌套三元表达式，复杂条件应改成 if 或清晰的变量。
     "no-nested-ternary": "error",
+    // 属性名与变量名相同时使用对象简写。
     "object-shorthand": "error",
+    // 限制 console 调用，仅允许明确用于诊断或结构化输出的方法。
     "no-console": [
       "warn",
       {
         "allow": ["warn", "error", "info", "group", "groupCollapsed", "groupEnd", "table"]
-      }
-    ],
-    "no-unused-vars": "off",
-    "typescript/no-unused-vars": [
-      "warn",
-      {
-        "argsIgnorePattern": "^_",
-        "varsIgnorePattern": "^_"
       }
     ]
   }
